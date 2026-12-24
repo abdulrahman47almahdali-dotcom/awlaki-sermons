@@ -691,6 +691,32 @@
     {
       "category": "sermons",
       "stableId": "1H8JkH2ftqRFBjIMFEo1hPf_bbn8SVRLM",
+      "topics": [
+        {
+          "second": 82,
+          "label": "قصة ضماد ولقائه بالنبي"
+        },
+        {
+          "second": 163,
+          "label": "أثر خطبة الحاجة في ضماد"
+        },
+        {
+          "second": 216,
+          "label": "دعوة النبي للناس"
+        },
+        {
+          "second": 279,
+          "label": "أثر التجار وأخلاقهم في نشر الدعوة"
+        },
+        {
+          "second": 413,
+          "label": "أثر الصلاة في القلب والحياة"
+        },
+        {
+          "second": 546,
+          "label": "التحذير من سفك الدماء"
+        }
+      ],
       "originalName": "55 أخبروا الناس | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11140269,
