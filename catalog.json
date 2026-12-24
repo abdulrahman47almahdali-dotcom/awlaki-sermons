@@ -249,6 +249,32 @@
     {
       "category": "sermons",
       "stableId": "1dZlIRmb_uyQ0XbNuzQOvuGnr-oTbc7gJ",
+      "topics": [
+        {
+          "second": 115,
+          "label": "البيت سكن ونعمة"
+        },
+        {
+          "second": 152,
+          "label": "المودة والاحترام بين أهل البيت"
+        },
+        {
+          "second": 224,
+          "label": "الأسرة مدرسة الأخلاق وأساس المجتمع"
+        },
+        {
+          "second": 300,
+          "label": "مكانة الأب وسنده لأبنائه"
+        },
+        {
+          "second": 369,
+          "label": "تعب الأب وعطاؤه لأسرته"
+        },
+        {
+          "second": 421,
+          "label": "أثر فقد الأب"
+        }
+      ],
       "originalName": "37 الأب عكاز القلب | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 10948653,
