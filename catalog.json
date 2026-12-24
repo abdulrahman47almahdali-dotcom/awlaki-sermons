@@ -309,6 +309,32 @@
     {
       "category": "sermons",
       "stableId": "1Ue678AeyrZEucWPrmqpWGVoHBlGIOkeC",
+      "topics": [
+        {
+          "second": 91,
+          "label": "وصية علي لكميل عن أصناف الناس"
+        },
+        {
+          "second": 147,
+          "label": "منزلة العلم في الإسلام"
+        },
+        {
+          "second": 210,
+          "label": "فضل مجالس الذكر"
+        },
+        {
+          "second": 365,
+          "label": "فضل التفقه وطلب العلم"
+        },
+        {
+          "second": 529,
+          "label": "دور العلماء في نشر العلم وحفظه"
+        },
+        {
+          "second": 741,
+          "label": "التحذير من الإساءة إلى العلماء"
+        }
+      ],
       "originalName": "26 العلم والعلماء | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 13124781,
