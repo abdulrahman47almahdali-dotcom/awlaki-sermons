@@ -475,6 +475,36 @@
     {
       "category": "sermons",
       "stableId": "1YWPIn9Rkpf2I2FNb-aSKhfr1DZh0KZ4u",
+      "topics": [
+        {
+          "second": 31,
+          "label": "مسارعة أبي بكر إلى الخيرات"
+        },
+        {
+          "second": 118,
+          "label": "اغتنام خمس قبل خمس"
+        },
+        {
+          "second": 270,
+          "label": "سبق المفردين وفضل الذكر"
+        },
+        {
+          "second": 443,
+          "label": "الغفلة في المجالس وإضاعة الوقت"
+        },
+        {
+          "second": 565,
+          "label": "طمأنينة القلب بذكر الله"
+        },
+        {
+          "second": 614,
+          "label": "فضل المساجد والتعلق بها"
+        },
+        {
+          "second": 699,
+          "label": "صيانة المساجد عن القيل والقال"
+        }
+      ],
       "originalName": "24 سبق المفردون | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 12245037,
