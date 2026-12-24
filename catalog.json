@@ -1499,6 +1499,28 @@
     {
       "category": "sermons",
       "stableId": "1TnZ5M3eEU6f-kRVWt0mM1nY7oTkriMW6",
+      "topics": [
+        {
+          "second": 218,
+          "label": "الأمر بالتوكل على الله في القرآن"
+        },
+        {
+          "second": 279,
+          "label": "افتقار الناس إلى الله"
+        },
+        {
+          "second": 373,
+          "label": "الثقة بالله عند البلاء والكرب"
+        },
+        {
+          "second": 496,
+          "label": "قصة نجاة إبراهيم من النار"
+        },
+        {
+          "second": 560,
+          "label": "التوكل وطلب الرزق في حديث الطير"
+        }
+      ],
       "originalName": "44 - توكل على الله | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 9492525,
