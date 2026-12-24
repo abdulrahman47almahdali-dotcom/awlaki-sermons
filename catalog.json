@@ -755,6 +755,32 @@
     {
       "category": "sermons",
       "stableId": "1BLk8teiS5I7Crrs8jkArhmDhVmUX6ywJ",
+      "topics": [
+        {
+          "second": 89,
+          "label": "أثر الفتن على القلوب"
+        },
+        {
+          "second": 261,
+          "label": "تعظيم الله وأثره على الإيمان"
+        },
+        {
+          "second": 307,
+          "label": "عظمة الخالق في تناسق الكون"
+        },
+        {
+          "second": 455,
+          "label": "إحاطة سمع الله وعلمه بكل شيء"
+        },
+        {
+          "second": 605,
+          "label": "الميزان والصراط وخشية الملائكة"
+        },
+        {
+          "second": 751,
+          "label": "حديث قدسي عن تحريم الظلم وافتقار الخلق إلى الله"
+        }
+      ],
       "originalName": "26 - إنه الله | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 14841261,
