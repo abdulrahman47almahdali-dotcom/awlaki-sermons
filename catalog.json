@@ -27,6 +27,24 @@
     {
       "category": "sermons",
       "stableId": "1XGKl-EzESdC8bsKocFmpzKbiUEx51MdU",
+      "topics": [
+        {
+          "second": 153,
+          "label": "أسباب غلاء الأسعار في الخطبة"
+        },
+        {
+          "second": 395,
+          "label": "الغلاء ابتلاء وكيف يتعامل المؤمن معه"
+        },
+        {
+          "second": 526,
+          "label": "أثر الغلاء على الفقراء وأصحاب الدخل المحدود"
+        },
+        {
+          "second": 646,
+          "label": "وصايا للتجار: السماحة وترك استغلال الغلاء"
+        }
+      ],
       "originalName": "43 غلاء الأسعار | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 14820525,
