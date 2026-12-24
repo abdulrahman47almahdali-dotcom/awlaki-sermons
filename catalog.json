@@ -881,6 +881,36 @@
     {
       "category": "sermons",
       "stableId": "1sVO4b13UEFGAj-9YyLZRYhFxBY1ZOYea",
+      "topics": [
+        {
+          "second": 104,
+          "label": "غفلة الناس عن ذكر النار"
+        },
+        {
+          "second": 183,
+          "label": "خوف الصحابة والصالحين من النار"
+        },
+        {
+          "second": 259,
+          "label": "سوق أهل النار وصفة جهنم"
+        },
+        {
+          "second": 385,
+          "label": "الصراط ومرور الناس على قدر أعمالهم"
+        },
+        {
+          "second": 455,
+          "label": "طعام أهل النار وشرابهم"
+        },
+        {
+          "second": 522,
+          "label": "نداء أهل النار وحسرتهم"
+        },
+        {
+          "second": 658,
+          "label": "وقاية النفس والأهل من النار"
+        }
+      ],
       "originalName": "63 - عن النار | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11821485,
