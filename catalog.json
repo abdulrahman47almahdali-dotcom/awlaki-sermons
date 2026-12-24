@@ -879,6 +879,28 @@
     {
       "category": "occasions",
       "stableId": "1Uwo6UO9KwljTRE1k2XP4ygmYHQxG9RU4",
+      "topics": [
+        {
+          "second": 181,
+          "label": "الرجوع إلى الله ومحاسبة النفس"
+        },
+        {
+          "second": 237,
+          "label": "قدوم رمضان وفضله"
+        },
+        {
+          "second": 402,
+          "label": "المبادرة بالتوبة قبل فوات الأوان"
+        },
+        {
+          "second": 654,
+          "label": "سعة مغفرة الله في الحديث القدسي"
+        },
+        {
+          "second": 749,
+          "label": "استقبال رمضان بتوبة صادقة مهما كثرت الذنوب"
+        }
+      ],
       "originalName": "01 رمضان شهر التوبة | خطبة | الشيخ جلال العولقي",
       "mimeType": "audio/mpeg",
       "byteSize": 13937709,
