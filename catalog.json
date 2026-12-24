@@ -433,6 +433,36 @@
     {
       "category": "sermons",
       "stableId": "1FiaO8TTxXxv3dJUBDoyEzkcJsSoP5pCa",
+      "topics": [
+        {
+          "second": 86,
+          "label": "تقدير الرزق وكتابته"
+        },
+        {
+          "second": 144,
+          "label": "كيف يصل الرزق إلى الجنين"
+        },
+        {
+          "second": 214,
+          "label": "قصة الرجل المحتاج ودعاء أهله"
+        },
+        {
+          "second": 278,
+          "label": "الثقة بوعد الله عند الخوف من الفقر"
+        },
+        {
+          "second": 429,
+          "label": "الاعتدال في طلب الرزق"
+        },
+        {
+          "second": 476,
+          "label": "الورع وترك الجشع في جمع المال"
+        },
+        {
+          "second": 557,
+          "label": "الرحمة بالضعفاء عند طلب الربح"
+        }
+      ],
       "originalName": "31 الرزق | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 10833453,
