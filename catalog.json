@@ -127,6 +127,36 @@
     {
       "category": "sermons",
       "stableId": "182Wj5JSLLO8OT3xaqQ-OnMSckSMU7AT9",
+      "topics": [
+        {
+          "second": 115,
+          "label": "المال نعمة ووسيلة للخير"
+        },
+        {
+          "second": 222,
+          "label": "فتنة المال وشدة التعلق به"
+        },
+        {
+          "second": 256,
+          "label": "أثر البخل على صاحبه وأهله"
+        },
+        {
+          "second": 379,
+          "label": "الاستعاذة من البخل والشح"
+        },
+        {
+          "second": 435,
+          "label": "البخيل بين ادخار المال والحساب عليه"
+        },
+        {
+          "second": 500,
+          "label": "دعاء الملَك للمنفق بالخلف"
+        },
+        {
+          "second": 626,
+          "label": "ما يبقى للمرء من ماله وعمله"
+        }
+      ],
       "originalName": "39 البخل | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11385645,
