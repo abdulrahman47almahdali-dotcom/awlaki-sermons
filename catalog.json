@@ -1441,6 +1441,36 @@
     {
       "category": "occasions",
       "stableId": "1DOfCHUog0cK3NElyVHKqEAKTutGnVdVJ",
+      "topics": [
+        {
+          "second": 107,
+          "label": "وداع العام الهجري"
+        },
+        {
+          "second": 202,
+          "label": "العبرة برحيل العام وتقلب الأحوال"
+        },
+        {
+          "second": 258,
+          "label": "مثل الدنيا بالنبات الذي يصير هشيما"
+        },
+        {
+          "second": 311,
+          "label": "انقضاء العمر والتحذير من الغفلة"
+        },
+        {
+          "second": 383,
+          "label": "الانشغال بمتاع الدنيا الزائل"
+        },
+        {
+          "second": 462,
+          "label": "المبادرة بالتوبة قبل الأجل"
+        },
+        {
+          "second": 575,
+          "label": "الحساب والجزاء على الأعمال"
+        }
+      ],
       "originalName": "07 لقد رحل العام | خطبة | الشيخ جلال العولقي",
       "mimeType": "audio/mpeg",
       "byteSize": 11386029,
