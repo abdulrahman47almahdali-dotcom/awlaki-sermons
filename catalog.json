@@ -223,6 +223,28 @@
     {
       "category": "sermons",
       "stableId": "1njUd6D--iF8YzYG30afnVkqwvp90_ddi",
+      "topics": [
+        {
+          "second": 100,
+          "label": "تقلب أحوال الناس وتوالي الأزمات"
+        },
+        {
+          "second": 169,
+          "label": "الفرار إلى الله عند البلاء"
+        },
+        {
+          "second": 322,
+          "label": "الدعوة إلى التوبة النصوح"
+        },
+        {
+          "second": 363,
+          "label": "الرجاء في مغفرة الله"
+        },
+        {
+          "second": 418,
+          "label": "العبرة بمن رحلوا والاستعداد للأجل"
+        }
+      ],
       "originalName": "34 سبب البلاء | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11629869,
