@@ -1,15 +1,28 @@
 {
   "summary": {
-    "itemCount": 62,
-    "totalBytes": 739669350,
+    "itemCount": 63,
+    "totalBytes": 745272240,
     "largestBytes": 17095725,
     "byCategory": {
-      "sermons": 55,
+      "sermons": 56,
       "occasions": 7
     }
   },
   "audioReady": true,
   "items": [
+    {
+      "category": "sermons",
+      "stableId": "test-salih-db28af2f9d33e36388ad9290",
+      "originalName": "مقتطف رسالة إلى الرجال — الشيخ صالح الفقيه.mp3",
+      "mimeType": "audio/mpeg",
+      "byteSize": 5602890,
+      "listingId": "test-salih-db28af2f9d33e36388ad9290",
+      "catalogName": "00 مقتطف رسالة إلى الرجال — الشيخ صالح الفقيه",
+      "catalogAddedAt": "2026-12-24T11:39:53+03:00",
+      "displayTitle": "مقتطف رسالة إلى الرجال — الشيخ صالح الفقيه",
+      "kind": "direct",
+      "proposedObjectName": "audio/test-salih-db28af2f9d33e36388ad9290.mp3"
+    },
     {
       "category": "sermons",
       "stableId": "1gFtOB7EoFeFaHOdWyqCZUYiLcUv-JtZI",
