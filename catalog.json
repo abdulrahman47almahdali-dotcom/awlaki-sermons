@@ -407,6 +407,36 @@
     {
       "category": "sermons",
       "stableId": "1OtNyUyqHgnzTOsObpIYKfO1TW9BaqhY0",
+      "topics": [
+        {
+          "second": 91,
+          "label": "كمال الدين وجمعه للناس بعد الفرقة"
+        },
+        {
+          "second": 181,
+          "label": "معنى الأخوة الإيمانية"
+        },
+        {
+          "second": 258,
+          "label": "حقوق المسلم على أخيه"
+        },
+        {
+          "second": 320,
+          "label": "النصيحة من مهام الأنبياء"
+        },
+        {
+          "second": 385,
+          "label": "أمثلة من نصائح النبي"
+        },
+        {
+          "second": 418,
+          "label": "حديث الدين النصيحة وفضلها"
+        },
+        {
+          "second": 642,
+          "label": "مسؤولية الآباء عن نصح أبنائهم"
+        }
+      ],
       "originalName": "27 الدين النصيحة | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11316909,
