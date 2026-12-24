@@ -1365,6 +1365,32 @@
     {
       "category": "sermons",
       "stableId": "1r8alMwbA65If0RzOyQDX001YjuJoI2ED",
+      "topics": [
+        {
+          "second": 94,
+          "label": "نزول آية إكمال الدين بعرفة"
+        },
+        {
+          "second": 148,
+          "label": "الفرح بنعمة إكمال الدين"
+        },
+        {
+          "second": 205,
+          "label": "هداية القرآن من الظلمات إلى النور"
+        },
+        {
+          "second": 226,
+          "label": "التمسك بالدين والاعتزاز بالهوية"
+        },
+        {
+          "second": 344,
+          "label": "ثبات يوسف عليه السلام على عقيدته"
+        },
+        {
+          "second": 395,
+          "label": "ثبات الإمام أحمد في المحنة"
+        }
+      ],
       "originalName": "14 - العقيدة | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11219373,
