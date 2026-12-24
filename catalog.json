@@ -12,6 +12,19 @@
   "items": [
     {
       "category": "sermons",
+      "stableId": "test-ikhlas-20261224-evening",
+      "originalName": "مقطع اختبار الإشعار.mp3",
+      "mimeType": "audio/mpeg",
+      "byteSize": 188781,
+      "listingId": "test-ikhlas-20261224-evening",
+      "catalogName": "00 مقطع اختبار الإشعار",
+      "catalogAddedAt": "2026-12-24T22:22:59+03:00",
+      "displayTitle": "مقطع اختبار الإشعار",
+      "kind": "direct",
+      "proposedObjectName": "audio/test-ikhlas-20261224-evening.mp3"
+    },
+    {
+      "category": "sermons",
       "stableId": "1gFtOB7EoFeFaHOdWyqCZUYiLcUv-JtZI",
       "topics": [
         {
