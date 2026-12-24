@@ -251,6 +251,32 @@
     {
       "category": "sermons",
       "stableId": "1Jhu8RWNv7_21zubEANm8PgDeOfz-SNJJ",
+      "topics": [
+        {
+          "second": 98,
+          "label": "قصة العابد ونعمة العافية"
+        },
+        {
+          "second": 151,
+          "label": "قيمة العافية ومعناها"
+        },
+        {
+          "second": 194,
+          "label": "الدعاء بالعفو والعافية"
+        },
+        {
+          "second": 390,
+          "label": "نعمة الأمن والصحة وقوت اليوم"
+        },
+        {
+          "second": 438,
+          "label": "العافية في الدين والدنيا والآخرة"
+        },
+        {
+          "second": 520,
+          "label": "حفظ الدين أعظم العافية"
+        }
+      ],
       "originalName": "32 العافية | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 12807597,
