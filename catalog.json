@@ -783,6 +783,32 @@
     {
       "category": "sermons",
       "stableId": "1f11m55YQ5ioEiarnYT9B8o8HpInLBby2",
+      "topics": [
+        {
+          "second": 98,
+          "label": "المبادرة بالأعمال الصالحة قبل الفتن"
+        },
+        {
+          "second": 195,
+          "label": "ذكر الله والتقرب إليه"
+        },
+        {
+          "second": 352,
+          "label": "صفة الجنة ونعيم أهلها"
+        },
+        {
+          "second": 505,
+          "label": "أدنى أهل الجنة منزلة"
+        },
+        {
+          "second": 599,
+          "label": "أعظم نعيم أهل الجنة: النظر إلى الله"
+        },
+        {
+          "second": 719,
+          "label": "التحذير من الغفلة"
+        }
+      ],
       "originalName": "22 - الجنة | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 12833325,
