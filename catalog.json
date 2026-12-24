@@ -755,6 +755,36 @@
     {
       "category": "sermons",
       "stableId": "1Gi988IG0kWGRFCNXd4FlE-3-jRMhWMdT",
+      "topics": [
+        {
+          "second": 104,
+          "label": "حتمية الموت لكل نفس"
+        },
+        {
+          "second": 188,
+          "label": "التفكر في سكرات الموت"
+        },
+        {
+          "second": 264,
+          "label": "إذا جاء الأجل: الغسل والكفن والدفن"
+        },
+        {
+          "second": 370,
+          "label": "غفلة الناس وانشغالهم بالدنيا"
+        },
+        {
+          "second": 408,
+          "label": "موت الفجأة"
+        },
+        {
+          "second": 497,
+          "label": "موعظة عند القبر والاستعداد للموت"
+        },
+        {
+          "second": 580,
+          "label": "مسؤولية الأب عن أهله"
+        }
+      ],
       "originalName": "27 - خطبة مؤثرة جداً للشيخ جلال العولقي حفظه الله.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11715885,
