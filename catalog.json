@@ -1815,6 +1815,32 @@
     {
       "category": "occasions",
       "stableId": "1zcODMhHCpwXivM-Ee2E_TtfeAI_JpfAl",
+      "topics": [
+        {
+          "second": 90,
+          "label": "وداع رمضان والثبات على العبادة بعده"
+        },
+        {
+          "second": 188,
+          "label": "قرب الآخرة وقصر ما بقي من الدنيا"
+        },
+        {
+          "second": 232,
+          "label": "الغفلة وأثرها في قسوة القلب"
+        },
+        {
+          "second": 360,
+          "label": "زيارة القبور للتذكير بالآخرة"
+        },
+        {
+          "second": 398,
+          "label": "دعوة الغافل إلى مراجعة نفسه"
+        },
+        {
+          "second": 429,
+          "label": "المبادرة إلى التوبة والاستغفار"
+        }
+      ],
       "originalName": "02 وداعاً رمضان | خطبة | الشيخ جلال العولقي",
       "mimeType": "audio/mpeg",
       "byteSize": 9153069,
