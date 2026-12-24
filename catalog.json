@@ -1387,6 +1387,28 @@
     {
       "category": "sermons",
       "stableId": "1XlHM56qaCv_NA9ZrfDuteoOPicbvtfgz",
+      "topics": [
+        {
+          "second": 84,
+          "label": "نعمة العقل وقدره عند الإنسان"
+        },
+        {
+          "second": 126,
+          "label": "خطاب القرآن لأولي الألباب"
+        },
+        {
+          "second": 269,
+          "label": "أضرار المخدرات على عقل الشباب ومستقبلهم"
+        },
+        {
+          "second": 338,
+          "label": "نصيحة للآباء بتحذير الشباب من المخدرات"
+        },
+        {
+          "second": 381,
+          "label": "السعادة لا تكون بتغييب العقل"
+        }
+      ],
       "originalName": "18 - أنسيتم أيها الشباب | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 9633453,
