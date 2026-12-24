@@ -1029,6 +1029,28 @@
     {
       "category": "sermons",
       "stableId": "1oq6TgfjJE7khbmiBO3zsttEhuqUgbsDe",
+      "topics": [
+        {
+          "second": 83,
+          "label": "سجود الملائكة وامتناع إبليس"
+        },
+        {
+          "second": 137,
+          "label": "الإخلاص في القول والعمل"
+        },
+        {
+          "second": 197,
+          "label": "شرطا قبول العمل: الإخلاص وموافقة السنة"
+        },
+        {
+          "second": 262,
+          "label": "التحذير من الرياء وإظهار الأعمال"
+        },
+        {
+          "second": 369,
+          "label": "صلاح السريرة وفضل العمل الخفي"
+        }
+      ],
       "originalName": "35 - الإخلاص لله تعالى | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 12852909,
