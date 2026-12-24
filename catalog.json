@@ -13,6 +13,36 @@
     {
       "category": "sermons",
       "stableId": "1gFtOB7EoFeFaHOdWyqCZUYiLcUv-JtZI",
+      "topics": [
+        {
+          "second": 86,
+          "label": "نعمة المسكن في سورة النحل"
+        },
+        {
+          "second": 155,
+          "label": "وصية المؤجر بالرفق بالمستأجر"
+        },
+        {
+          "second": 235,
+          "label": "أثر الغلاء والطمع على الناس"
+        },
+        {
+          "second": 290,
+          "label": "مواساة الأنصار للمهاجرين"
+        },
+        {
+          "second": 368,
+          "label": "العلاقة بين المؤجر والمستأجر"
+        },
+        {
+          "second": 413,
+          "label": "فضل تفريج الكرب والسماحة"
+        },
+        {
+          "second": 476,
+          "label": "التجاوز عن المدين المعسر"
+        }
+      ],
       "originalName": "44 الرفق بالمستأجر والدعاء للفاشر | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11211309,
