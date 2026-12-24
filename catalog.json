@@ -305,6 +305,32 @@
     {
       "category": "sermons",
       "stableId": "1OTi2Td8scJnHNKKj9XHAVl7rHx-1R6zV",
+      "topics": [
+        {
+          "second": 91,
+          "label": "زينة الحياة الدنيا وحب الشهوات"
+        },
+        {
+          "second": 256,
+          "label": "التعلق بالمال وآفاته"
+        },
+        {
+          "second": 321,
+          "label": "القناعة وعلاج الطمع والجشع"
+        },
+        {
+          "second": 391,
+          "label": "الرضا بالرزق والاكتفاء بالحلال"
+        },
+        {
+          "second": 455,
+          "label": "الغنى غنى القلب"
+        },
+        {
+          "second": 568,
+          "label": "التحذير من الاعتداء على الممتلكات"
+        }
+      ],
       "originalName": "30 القناعة | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 11770029,
