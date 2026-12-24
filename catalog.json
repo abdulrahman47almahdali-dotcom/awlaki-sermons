@@ -1085,6 +1085,36 @@
     {
       "category": "sermons",
       "stableId": "1C6MyBXF9Pmq_ruB_rGUWqNzqiWwmMeKz",
+      "topics": [
+        {
+          "second": 80,
+          "label": "معنى حسبنا الله ونعم الوكيل"
+        },
+        {
+          "second": 150,
+          "label": "توكل الأنبياء في الشدائد"
+        },
+        {
+          "second": 201,
+          "label": "رجاء الفرج عند الهم والكرب"
+        },
+        {
+          "second": 265,
+          "label": "قدرة الله ونفاذ أمره"
+        },
+        {
+          "second": 318,
+          "label": "الثقة بالله في قصة الغار"
+        },
+        {
+          "second": 365,
+          "label": "الثبات في قصة الخندق"
+        },
+        {
+          "second": 512,
+          "label": "قرب الله من عباده عند الشدائد"
+        }
+      ],
       "originalName": "55 - الثقة بالله | خطبة | الشيخ جلال العولقي.mp3",
       "mimeType": "audio/mpeg",
       "byteSize": 12019245,
